@@ -143,7 +143,7 @@ h1 em, h2 em { color: #567152; font-weight: 500; }
 .contact-copy address span { color: #d1dbc9; font-size: .9rem; }
 .contact-links { display: flex; flex-wrap: wrap; gap: .55rem 1.25rem; }
 .contact-copy .text-link { text-decoration-color: #a7baa3; }
-.phone-icon { width: .72rem; height: .85rem; border: solid currentColor; border-width: 0 0 .17rem .17rem; border-radius: 35% 20% 40% 45%; transform: rotate(-25deg); }
+.phone-icon { flex: none; width: 1.125rem; height: 1.125rem; }
 .contact-image { position: relative; display: block; width: 100%; }
 .contact-image img { aspect-ratio: 1.33; height: auto; object-fit: cover; border-radius: .2rem; }
 .contact-image span { position: absolute; inset: auto auto .9rem .9rem; display: flex; align-items: center; gap: .6rem; padding: .65rem .95rem; color: var(--green); background: var(--white); border-radius: 4rem; font-size: .85rem; font-weight: 800; }
